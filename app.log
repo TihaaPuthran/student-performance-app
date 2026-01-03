@@ -1,0 +1,36 @@
+2026-01-03 16:42:22,758 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-03 16:42:22,759 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-03 16:42:22,770 - INFO -  * Restarting with watchdog (fsevents)
+2026-01-03 16:42:23,658 - WARNING -  * Debugger is active!
+2026-01-03 16:42:23,671 - INFO -  * Debugger PIN: 244-436-004
+2026-01-03 16:45:40,349 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-03 16:45:40,349 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-03 16:45:40,356 - INFO -  * Restarting with watchdog (fsevents)
+2026-01-03 16:45:41,208 - WARNING -  * Debugger is active!
+2026-01-03 16:45:41,218 - INFO -  * Debugger PIN: 244-436-004
+2026-01-03 16:46:03,686 - INFO - 127.0.0.1 - - [03/Jan/2026 16:46:03] "GET / HTTP/1.1" 200 -
+2026-01-03 16:46:03,799 - INFO - 127.0.0.1 - - [03/Jan/2026 16:46:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-01-03 16:46:21,562 - INFO - 127.0.0.1 - - [03/Jan/2026 16:46:21] "POST /predict HTTP/1.1" 200 -
+2026-01-03 16:48:49,236 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-03 16:48:49,238 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-03 16:48:49,249 - INFO -  * Restarting with watchdog (fsevents)
+2026-01-03 16:48:50,081 - WARNING -  * Debugger is active!
+2026-01-03 16:48:50,091 - INFO -  * Debugger PIN: 244-436-004
+2026-01-03 16:50:09,784 - INFO - 127.0.0.1 - - [03/Jan/2026 16:50:09] "GET / HTTP/1.1" 200 -
+2026-01-03 16:50:09,838 - INFO - 127.0.0.1 - - [03/Jan/2026 16:50:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-01-03 16:50:26,734 - INFO - 127.0.0.1 - - [03/Jan/2026 16:50:26] "POST /predict HTTP/1.1" 200 -
+2026-01-03 16:50:26,773 - INFO - 127.0.0.1 - - [03/Jan/2026 16:50:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-01-03 16:52:58,455 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-03 16:52:58,455 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-03 16:52:58,466 - INFO -  * Restarting with watchdog (fsevents)
+2026-01-03 16:52:59,493 - WARNING -  * Debugger is active!
+2026-01-03 16:52:59,511 - INFO -  * Debugger PIN: 244-436-004
+2026-01-03 16:53:13,524 - INFO - 127.0.0.1 - - [03/Jan/2026 16:53:13] "GET / HTTP/1.1" 200 -
+2026-01-03 16:53:13,631 - INFO - 127.0.0.1 - - [03/Jan/2026 16:53:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-01-03 16:53:38,344 - INFO - 127.0.0.1 - - [03/Jan/2026 16:53:38] "POST /predict HTTP/1.1" 200 -
+2026-01-03 16:53:38,383 - INFO - 127.0.0.1 - - [03/Jan/2026 16:53:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-01-03 16:53:38,410 - INFO - 127.0.0.1 - - [03/Jan/2026 16:53:38] "POST /predict HTTP/1.1" 200 -
